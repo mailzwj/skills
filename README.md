@@ -12,6 +12,7 @@
 * `acestep-songwriting`: ACE-Step-1.5 歌曲创作 SKILL
 * `minimax-h3-action-prompt`: MiniMax H3打斗提示词生成技能，配合 `wushu_action` LoRA使用
 * `fight-shot-designer`: MiniMax H3 对打镜头设计技能
+* `cn-music-designer`: 根据用户描述，生成歌词+Caption，适合ACE-V1-Flash
 
 ## 3d-animation-short-spec
 3D皮克斯风格动画短片生成技能。基于[MiniMax-H3/skills/3d-animation-short-generator](https://github.com/MiniMax-AI/MiniMax-H3/tree/main/skills/3d-animation-short-generator)改写。与原技能异同对比如下：
